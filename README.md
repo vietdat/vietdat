@@ -14,6 +14,6 @@ Next.js · React · TypeScript · Tailwind CSS · Cloudflare Workers · AI video
 
 ## Available for freelance
 
-I take freelance projects on **Upwork** and **Fiverr** — Next.js web apps and AI photo/video editing.
+I take freelance projects on [**Upwork**](https://www.upwork.com/freelancers/~0172acabb588d896f9) and [**Fiverr**](https://www.fiverr.com/dtekstudio) — Next.js web apps and AI photo/video editing.
 
 📍 Ho Chi Minh City, Vietnam · 🌐 [thiepmoi.digital](https://thiepmoi.digital)
